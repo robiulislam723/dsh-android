@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DSH</string>
+    <string name="auth_title">Sign in</string>
+    <string name="auth_message">Password for %1$s (user: dsh)</string>
+    <string name="password_hint">Proxy password</string>
+</resources>
